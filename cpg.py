@@ -1,5 +1,4 @@
 import random
-rng = random.Random(1)
 
 def cpg_oe(seq):
     # Observed/expected CpG ratio for a DNA sequence
