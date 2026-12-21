@@ -10,10 +10,10 @@
 * NEXT: Write cpg_oe and test it on "CG" and "ACGT" by hand.
 
 ## [2026-12-21]
-* DID: Implemented four core CpG analysis functions: cpg_oe(), cpg_percent(), sliding_oe(), and shuffle(). Ran tests for each function with artificial DNA sequences. Results matched with hand-checked values.
-* GOT: Completed cpg.py.
+* DID: Implemented four core CpG analysis functions: cpg_oe(), cpg_percent(), sliding_oe(), and shuffle(). Tested each function using artificial DNA sequences; results matched hand-calculated values.
+* GOT: Completed and validated cpg.py.
 * BROKE/SURPRISED: Nothing unexpected.
-* NEXT: Develop analysis.py and test analysis.py with artificial DNA sequence.
+* NEXT: Develop analysis.py and begin the genome-wide analysis pipeline.
 
 ## REFERENCES
 ** Settings **
