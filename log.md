@@ -1,7 +1,7 @@
 # LAB LOG - CPG REPLICATION
 
-Project: CpG depletion in RNA virus genome
-Repository started: Dec 20th 2026
+* Project: CpG depletion in RNA virus genome
+* Repository started: Dec 20th 2026
 
 ## [2026-12-20]
 * DID: Created the 14-item checklist (CpG replication guide doc). Created the GitHub repository with README and log file. Installed biopython, pandas, matplotlib.
